@@ -1,0 +1,15 @@
+{
+  "case_id": "string",
+  "pages": [
+    {
+      "id": "P1",
+      "role": "question | method | results | conclusion | limitations",
+      "claim": "一句话页级主张",
+      "bullets": ["可讲述短语 ≤5 条，不删科学限定语"],
+      "evidence": [{"type": "figure | table | section", "ref": "Fig. 2", "verbatim": "原文数字/结论（可选）"}],
+      "chart_policy": "redraw | cite_original",
+      "speaker_note": "过渡/强调/被问补充（不重复页面文字）"
+    }
+  ],
+  "note": "chart_policy=redraw 仅当来源有数据表可重绘，并须标注数据来源；位图/示意图一律 cite_original。"
+}
