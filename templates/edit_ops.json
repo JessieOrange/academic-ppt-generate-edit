@@ -1,0 +1,9 @@
+{
+  "ops": [    {"slide": 3, "action": "replace_text", "find": "旧文字", "replace": "新文字"},
+    {"slide": 2, "action": "add_bullet", "text": "新增要点", "size": 14},
+    {"slide": 4, "action": "set_text", "placeholder": 1, "text": "压缩后的要点", "size": 16},
+    {"slide": 4, "action": "set_font", "shape": "Title 1", "size": 20, "bold": true},
+    {"slide": 5, "action": "delete_shape", "shape": "TextBox 3"}
+  ],
+  "note": "只写要改的页与形状；越界或找不到的算子会被跳过并报原因，不影响其余算子。"
+}
